@@ -95,6 +95,7 @@ znap prompt denysdovhan/spaceship-prompt
 znap source zsh-users/zsh-syntax-highlighting
 znap source zsh-users/zsh-autosuggestions
 znap source jreese/zsh-titles
+znap source zpm-zsh/helpers
 znap source zpm-zsh/ls
 znap source ohmyzsh/ohmyzsh lib/{key-bindings,completion}
 
